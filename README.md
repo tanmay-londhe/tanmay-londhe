@@ -23,9 +23,10 @@
 
 | Project | Description | Tech |
 |--------|-------------|------|
+| [Cockpit IPC Communication Demo](https://github.com/tanmay-londhe/cockpit-ipc-demo) | Producer-consumer IPC system modelling automotive cockpit inter-process comm — display manager, camera service & HMI as independent concurrent processes | C++ · Linux · POSIX |
 | [Haptic Force-Feedback FSM Simulator](https://github.com/tanmay-londhe) | Terminal-based automotive touchscreen haptic FSM from real Porsche validation data — dual-threshold FSM, CAN-FD frame simulation, live ncurses dashboard | C++ · Linux · ncurses |
 | [Solenoid Thermal Management System](https://github.com/tanmaylondhe020) | Automated thermal safety controller for Ford Rotary Knob 100K-cycle endurance — CAPL + embedded C, duty-cycle lookup across −40°C to 85°C | Embedded C · CAPL · CAN-FD · Arduino |
-| [Cockpit IPC Communication Demo](https://github.com/tanmaylondhe020) | Producer-consumer IPC system modelling automotive cockpit inter-process comm — display manager, camera service & HMI as independent concurrent processes | C++ · Linux · POSIX |
+
 
 ---
 
